@@ -1,0 +1,16 @@
+catalog_id	title	year	director	genre	runtime_minutes	worldwide_gross_usd	status	trailer
+CV-001	Gladiator	2000	Ridley Scott	Action/Drama	155	465000000	Watched	
+CV-002	The Lord of the Rings: The Return of the King	2003	Peter Jackson	Fantasy/Adventure	201	1146000000	Watched	
+CV-003	Finding Nemo	2003	Andrew Stanton	Animation/Family	100	940000000	Watched	
+CV-004	The Dark Knight	2008	Christopher Nolan	Action/Crime	152	1005000000	Watched	
+CV-005	WALL·E	2008	Andrew Stanton	Animation/Family	98	533000000	Watched	
+CV-006	Avatar	2009	James Cameron	Sci-Fi/Adventure	162	2923000000	Watched	
+CV-007	Inglourious Basterds	2009	Quentin Tarantino	Drama/War	153	321000000	Watched	
+CV-008	Toy Story 3	2010	Lee Unkrich	Animation/Family	103	1067000000	Watched	
+CV-009	Inception	2010	Christopher Nolan	Sci-Fi/Thriller	148	839000000	Watched	
+CV-010	Harry Potter and the Deathly Hallows – Part 2	2011	David Yates	Fantasy/Adventure	130	1342000000	Watched	
+CV-011	The Avengers	2012	Joss Whedon	Action/Adventure	143	1520000000	Watched	
+CV-012	Life of Pi	2012	Ang Lee	Adventure/Drama	127	609000000	Watched	
+CV-013	Gravity	2013	Alfonso Cuarón	Sci-Fi/Thriller	91	723000000	Watched	
+CV-014	Frozen	2013	Chris Buck, Jennifer Lee	Animation/Family	102	1290000000	Watched	
+CV-015	Transformers: Age of Extinction	2014	Michael Bay	Action/Sci-Fi	165	1294000000	Watched	
